@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manzano Cycles | Tradición y Mecánica de Precisión en la Guerrero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass { 
+            background: rgba(255, 255, 255, 0.03); 
+            backdrop-filter: blur(10px); 
+            border: 1px solid rgba(255, 255, 255, 0.05); 
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #f97316, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-[#0a0a0a] text-zinc-100 selection:bg-orange-500/30">
+
+    <nav class="fixed w-full z-50 backdrop-blur-lg border-b border-white/5 bg-black/20">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <img src="manzano-cycles-chains.jpeg" alt="Manzano Cycles Logo Cadenas" class="h-12 w-auto" />
+            <div class="flex gap-4 items-center">
+                <a href="#servicios" class="text-sm text-zinc-400 hover:text-white transition-colors hidden md:block">Servicios</a>
+                <a href="#ubicacion" class="text-sm text-zinc-400 hover:text-white transition-colors hidden md:block">Ubicación</a>
+                <a href="https://wa.me/5215544416657" target="_blank" class="bg-orange-600 hover:bg-orange-500 text-white text-xs font-bold px-6 py-2.5 rounded-full transition-all uppercase tracking-wider">
+                    Contacto
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative min-h-screen flex items-center justify-center pt-24 pb-16 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-30 z-0">
+            <div class="absolute top-1/4 -left-1/4 w-96 h-96 bg-orange-600/20 blur-[140px] rounded-full"></div>
+            <div class="absolute bottom-1/4 -right-1/4 w-96 h-96 bg-orange-600/10 blur-[140px] rounded-full"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+            <img src="winged-bike-apple.jpeg" alt="Manzano Cycles Logo Alado" class="h-40 md:h-56 w-auto mx-auto mb-10 drop-shadow-[0_0_15px_rgba(249,115,22,0.3)]" />
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold leading-[0.9] mb-6 tracking-tighter">
+                MANZANO CYCLES | LA <span class="text-gradient underline decoration-orange-500/30">TRADICIÓN</span> DE LA COL. GUERRERO
+            </h1>
+            <p class="max-w-2xl mx-auto text-zinc-400 text-xl mb-12 font-light leading-relaxed">
+                "Más de <span id="años-contador" class="font-bold text-orange-500">0</span> años de legado familiar, ahora en movimiento." Mecánica de precisión y restauración experta.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="https://wa.me/5215544416657" class="bg-orange-600 hover:bg-orange-500 text-white px-12 py-4 rounded-2xl font-bold transition-all flex items-center justify-center gap-3 shadow-lg shadow-orange-600/20">
+                    <i class="fab fa-whatsapp"></i> Pide tu Presupuesto
+                </a>
+                <a href="#servicios" class="bg-zinc-900 border border-white/5 px-12 py-4 rounded-2xl font-bold hover:bg-zinc-800 transition-all text-zinc-200">
+                    Ver Servicios
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto border-t border-white/5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-4xl font-bold italic uppercase mb-6 tracking-tight">Accesorios y Componentes</h2>
+                <p class="text-zinc-400 text-lg mb-8 leading-relaxed">
+                    Contamos con una selección premium de cascos, zapatillas, componentes electrónicos de marcas como **SRAM** y **Shimano**, además de nutrición deportiva.
+                </p>
+                <ul class="space-y-4 text-zinc-300">
+                    <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Transmisiones Electrónicas</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Calzado especializado y Cascos</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-check text-orange-500"></i> Nutrición y accesorios de ruta</li>
+                </ul>
+            </div>
+            <div class="rounded-[2.5rem] overflow-hidden border border-white/10 shadow-2xl">
+    <img src="componentesbici.jpeg" alt="Componentes de bicicleta" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+</div>
+        </div>
+    </section>
+
+    <section id="servicios" class="py-32 px-6 max-w-7xl mx-auto">
+        <div class="mb-16">
+            <h2 class="text-4xl font-bold italic uppercase tracking-tight text-white/90">Servicios Profesionales</h2>
+            <div class="h-1 w-24 bg-orange-600 mt-2"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass p-10 rounded-3xl hover:border-orange-500/40 transition-all">
+                <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center mb-8 border border-orange-500/20 text-orange-500">
+                    <i class="fas fa-tools text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-semibold mb-5 italic uppercase">Mecánica de Precisión</h3>
+                <p class="text-zinc-500 leading-relaxed">Ajustes finos, purgado de frenos hidráulicos y mantenimiento de suspensiones.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl hover:border-orange-500/40 transition-all">
+                <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center mb-8 border border-orange-500/20 text-orange-500">
+                    <i class="fas fa-history text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-semibold mb-5 italic uppercase">Restauración Experta</h3>
+                <p class="text-zinc-500 leading-relaxed">Devolvemos el brillo y la funcionalidad a bicicletas clásicas con respeto al legado.</p>
+            </div>
+            <div class="glass p-10 rounded-3xl hover:border-orange-500/40 transition-all">
+                <div class="w-14 h-14 bg-orange-500/10 rounded-2xl flex items-center justify-center mb-8 border border-orange-500/20 text-orange-500">
+                    <i class="fas fa-shopping-cart text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-semibold mb-5 italic uppercase">Venta de Refacciones</h3>
+                <p class="text-zinc-500 leading-relaxed">Stock completo de componentes de alta calidad para cualquier tipo de bicicleta.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="py-32 px-6 bg-zinc-950 border-t border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+            <div class="flex-1">
+                <h2 class="text-5xl font-black mb-8 uppercase tracking-tighter">Visita el Taller</h2>
+                <p class="text-zinc-400 mb-10 text-lg leading-relaxed text-gradient font-bold italic">Félix U. Gómez 37, Col. Guerrero, CDMX.</p>
+                <div class="space-y-6 text-zinc-300">
+                    <div class="flex items-center gap-5 border-l-4 border-orange-600 pl-6 py-1">
+                        <span class="font-bold w-24 text-orange-500 uppercase text-xs tracking-widest">Lunes - Sábado</span>
+                        <span>10:00 AM - 6:30 PM</span>
+                    </div>
+                    <div class="flex items-center gap-5 pl-7 text-zinc-500">
+                        <span class="font-bold w-24 uppercase text-xs tracking-widest">Domingo</span>
+                        <span>Cerrado</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex-1 w-full h-[450px] rounded-[3rem] overflow-hidden border border-white/10 shadow-2xl">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.338507850849!2d-99.1444166!3d19.4416667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f8d689656787%3A0x999100d3396fbfc6!2sF%C3%A9lix%20U.%20G%C3%B3mez%2037%2C%20Guerrero%2C%20Cuauht%C3%A9moc%2C%2006300%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1700000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-black">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-12 italic uppercase tracking-[0.3em] text-zinc-500">Síguenos en redes</h2>
+            <div class="flex flex-col md:flex-row gap-8 justify-center">
+                <a href="https://www.instagram.com/manzanocycles" target="_blank" class="glass p-8 rounded-3xl flex items-center gap-6 hover:border-orange-500/50 transition-all group w-full md:w-80">
+                    <div class="w-12 h-12 bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-600 rounded-xl flex items-center justify-center shadow-lg"><i class="fab fa-instagram text-white text-2xl"></i></div>
+                    <div class="text-left"><p class="font-bold text-lg group-hover:text-orange-500 transition-colors">Instagram</p><p class="text-zinc-500 text-sm">@manzanocycles</p></div>
+                </a>
+                <a href="https://www.facebook.com/manzanocycles" target="_blank" class="glass p-8 rounded-3xl flex items-center gap-6 hover:border-orange-500/50 transition-all group w-full md:w-80">
+                    <div class="w-12 h-12 bg-[#1877F2] rounded-xl flex items-center justify-center shadow-lg"><i class="fab fa-facebook-f text-white text-2xl"></i></div>
+                    <div class="text-left"><p class="font-bold text-lg group-hover:text-orange-500 transition-colors">Facebook</p><p class="text-zinc-500 text-sm">Manzano Cycles</p></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 px-6 text-center border-t border-white/5">
+        <p class="text-zinc-700 text-xs tracking-widest uppercase mb-3">© 2026 Manzano Cycles</p>
+        <p class="text-zinc-600 text-[11px]">Sitio diseñado por <span class="text-zinc-400 font-semibold">Carlos Maldonado</span></p>
+    </footer>
+
+    <script>
+        const countTarget = 80;
+        const element = document.getElementById('años-contador');
+        let count = 0;
+        const speed = 25; 
+
+        const updateCount = () => {
+            if (count < countTarget) {
+                count++;
+                element.innerText = count;
+                setTimeout(updateCount, speed);
+            }
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) updateCount();
+        }, { threshold: 0.5 });
+        
+        if(element) observer.observe(element);
+    </script>
+</body>
+</html>
